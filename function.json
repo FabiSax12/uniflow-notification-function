@@ -1,0 +1,12 @@
+{
+  "scriptFile": "dist/functions/NotificationConsumer.js",
+  "bindings": [
+    {
+      "name": "queueItem",
+      "type": "storageQueue",
+      "direction": "in",
+      "queueName": "notifications-queue",
+      "connection": "AzureWebJobsStorage"
+    }
+  ]
+}
